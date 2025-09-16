@@ -1,0 +1,101 @@
+[
+  {
+    "name": "백우진",
+    "enName": "Paik Woo Jin",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1707196342846.jpg",
+    "email": "wjpaik@kku.ac.kr",
+    "phone": "043-840-3598",
+    "office": "상허산학협력관 204호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351717&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "선우하식",
+    "enName": "Sunwoo Ha Sik",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604538161839.jpg",
+    "email": "sunwoo@kku.ac.kr",
+    "phone": "043-840-3593",
+    "office": "자연과학관 410호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351116&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "김창호",
+    "enName": "Kim Chang Ho",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604538200439.jpg",
+    "email": "kimchang@kku.ac.kr",
+    "phone": "043-840-3597",
+    "office": "자연과학관 413-3호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351117&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "강현규",
+    "enName": "Kang Hyun Kyu",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604538311613.jpg",
+    "email": "hkkang@kku,ac,kr",
+    "phone": "043-840-3619",
+    "office": "상허산학협력관 103호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351119&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "김정환",
+    "enName": "Kim Jung Hwan",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604538440309.jpg",
+    "email": "jhkim@kku.ac.kr",
+    "phone": "043-840-3599",
+    "office": "상허산학협력관 203호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351121&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "전흥석",
+    "enName": "Jeon Heung Seok",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1721183915628.jpg",
+    "email": "hsjeon@kku.ac.kr",
+    "phone": "043-840-3621",
+    "office": "상허산학협력관 104호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351142&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "고명철",
+    "enName": "Ko Myeong Cheol",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604990210227.jpg",
+    "email": "cheol@kku.ac.kr",
+    "phone": "043-840-3618",
+    "office": "상허산학협력관 106호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351718&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "박민규",
+    "enName": "Park Min Kyu",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604990257022.jpg",
+    "email": "minkyup@kku.ac.kr",
+    "phone": "043-840-3559",
+    "office": "상허산학협력관 105호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351719&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "한상철",
+    "enName": "Han Sang Chul",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604990303620.jpg",
+    "email": "schan@kku.ac.kr",
+    "phone": "043-840-3605",
+    "office": "상허산학협력관 102호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351720&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "이철원",
+    "enName": "Lee Chul Won",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1712021420607.jpg",
+    "email": "cheolwonlee@kku.ac.kr",
+    "phone": "043-840-3603",
+    "office": "상허산학협력관 307호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=551450&VIEW_SCREEN=Y"
+  },
+  {
+    "name": "신문선",
+    "enName": "",
+    "photo": "https://cs.kku.ac.kr/ajaxFile/CMN_SVC/FileView.do?GBN=TEL_CON&SITE_NO=wwwkr&FILE_NM=wwwkr_telephone_14177_1604990350435.jpg",
+    "email": "msshin@kku.ac.kr",
+    "phone": "043-840-3602",
+    "office": "종합강의동 319호",
+    "profileUrl": "https://cs.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=30&CONTENTS_NO=&P_TAB_NO=&TAB_NO=&C_ID=363&C_IDX=351722&VIEW_SCREEN=Y"
+  }
+]
